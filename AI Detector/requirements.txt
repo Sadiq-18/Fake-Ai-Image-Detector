@@ -1,0 +1,10 @@
+streamlit
+flask
+opencv-python
+pillow
+numpy
+pandas
+tensorflow
+matplotlib
+scikit-learn
+sqlalchemy
